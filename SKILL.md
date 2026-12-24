@@ -1,12 +1,12 @@
 ---
 name: conference-paper
-description: "会议和期刊论文写作指南。起草、修改、检查论文的任何部分时使用:故事主线和场景、标题、摘要、引言、相关工作、方法、实验、公式和数字、主图设计、图注、表格、版面、投稿前自查。按赛道给写法(ACL/NLP、ML、语音、视觉、系统、HCI、IJCAI、多媒体、数据集与基准、期刊)。Use when writing, revising or checking a conference or journal paper, or designing its figures and tables."
+description: "会议和期刊论文写作指南。起草、修改、检查论文的任何部分时使用:故事主线和场景、标题、摘要、引言、相关工作、方法、实验、公式和数字、页面安排、主图设计、图注、表格、附录、投稿前自查。按赛道给写法(ACL/NLP、ML、语音、视觉、系统、HCI、IJCAI/AAAI、多媒体、数据集与基准、期刊、立场论文)。Use when writing, revising or checking a conference or journal paper, or designing its figures and tables."
 ---
 
 # Conference paper
 
 - 总指南: [references/guide.md](references/guide.md)
-- 各赛道细节(主线、主图版式、图注句式、表格): `references/tracks/`
+- 各赛道细节(主线、页面安排、主图版式、图注句式、表格、各节写法、附录、自查): `references/tracks/`
 
 | 投稿方向 | 文件 |
 |---|---|
@@ -15,11 +15,14 @@ description: "会议和期刊论文写作指南。起草、修改、检查论文
 | Interspeech、ICASSP | [tracks/speech.md](references/tracks/speech.md) |
 | CVPR、ICCV、ECCV | [tracks/vision.md](references/tracks/vision.md) |
 | 数据集与基准 | [tracks/benchmarks.md](references/tracks/benchmarks.md) |
-| IJCAI、ACM MM、ICME | [tracks/ijcai-mm.md](references/tracks/ijcai-mm.md) |
+| IJCAI、AAAI | [tracks/ijcai-aaai.md](references/tracks/ijcai-aaai.md) |
+| ACM MM、ICME | [tracks/multimedia.md](references/tracks/multimedia.md) |
 | OSDI、SOSP、NSDI、ATC | [tracks/systems.md](references/tracks/systems.md) |
 | CHI、CSCW、UIST | [tracks/hci.md](references/tracks/hci.md) |
+| 期刊长文 | [tracks/journal.md](references/tracks/journal.md) |
+| 立场论文 | [tracks/position.md](references/tracks/position.md) |
 
-EMNLP、NAACL 用 ACL 那份;它只看过 ACL 的论文。
+多媒体那份的样本是 ACM MM,没有 ICME。
 
 ## 动笔前
 
