@@ -1,6 +1,6 @@
 ---
 name: conference-paper
-description: "会议和期刊论文写作指南。起草、修改、检查论文的任何部分时使用:故事主线和场景、标题、摘要、引言、相关工作、方法、实验、公式和数字、页面安排、主图设计、图注、表格、附录、版面整洁、投稿前自查。按赛道给写法(ACL/NLP、ML、语音、视觉、系统、HCI、IJCAI/AAAI、ACM MM、ICME、数据集与基准、期刊、立场论文)。Use when writing, revising or checking a conference or journal paper, or designing its figures and tables."
+description: "会议和期刊论文写作指南。起草、修改、检查论文的任何部分时使用:故事主线和场景、标题、摘要、引言、相关工作、方法、实验、公式和数字、页面安排、主图设计、图注、表格、附录、版面整洁、完成前清单(主图、图注、补充材料包)。按赛道给写法(ACL/NLP、ML、语音、视觉、系统、HCI、IJCAI/AAAI、ACM MM、ICME、数据集与基准、期刊、立场论文)。Use when writing, revising or checking a conference or journal paper, or designing its figures and tables."
 ---
 
 # Conference paper
@@ -33,7 +33,7 @@ description: "会议和期刊论文写作指南。起草、修改、检查论文
 1. guide.md 一到五节全读:总原则、像论文不像技术报告、通用写法、公式和数字、图表和版面。
 2. guide.md 第六节读目标赛道那一小节,用 `grep -n "^##" references/guide.md` 找行号。
 3. 读对应的 tracks 文件。
-4. 写完过一遍第七节的自查清单,逐页看编译出来的版面,按第五节"版面整洁"修。
+4. 完成前过第七节的清单,见下。
 
 第一节的总原则照做;其中讲写法的条目和对比结果冲突时,按对比结果。数字属实、引用核实、不放内部和身份信息、会议官方规则,这几条不让步。其余部分是各赛道的常见写法。
 
@@ -46,6 +46,10 @@ description: "会议和期刊论文写作指南。起草、修改、检查论文
 3. 列出表格的行和列,写好表注。
 4. 写引言,沿着图走读。
 5. 写方法、实验、相关工作、摘要、结论。
+
+## 完成前
+
+说写完、改完或可以投之前,按 guide.md 第七节逐项过:对比往年录用论文、主图、图注、内容、文字、版面、引用、附录和补充材料包、审读和收尾。每一项写结果和依据。再过一遍目标赛道 tracks 文件末尾的自查。
 
 ## 和实际论文对不上时
 
