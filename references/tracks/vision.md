@@ -267,7 +267,7 @@ Table N. **Ablation study on [split].** 'w/o X' removes [...]. The best / second
 - 先写问题定义或基线公式,再写改动。
 - 两个难点就写 "(1) how to ... (2) how to ...",小节按这两个难点排。
 - 原理型可先列扩展要满足的几条要求,再给做法。
-- 编号公式中位约 5 个,大模型和改用预训练模型类常只有 0 到 4 个。算法框约 6/38。
+- 编号公式中位约 6 到 8 个,大模型和改用预训练模型类常只有 0 到 4 个。算法框约 6/38。
 
 ### 实验
 - 开头用加粗段分开写:Implementation Details、Datasets、Metrics、Baselines。
@@ -282,7 +282,7 @@ Table N. **Ablation study on [split].** 'w/o X' removes [...]. The best / second
 
 ### 结论和局限
 - 节名多为 Conclusion。一段,10 行到半栏,第一句 `We presented [Name], a [type] that [capability].`
-- 局限按总指南一.3 处理。实际做法:38 篇里 24 篇正文写了,常见形式是结论节末尾一段加粗 "Limitations."。
+- 局限按总指南一.3 处理。实际做法:oral 样本 38 篇里 24 篇正文写了,常见形式是结论节末尾一段加粗 "Limitations.";一般录用里正文写的只有约两成以下。
 - 会议要求写时的骨架:`**Limitations.** Since our approach only [design choice], it can fail to [case]; this may be resolved by [route].`
 
 ## 八、相关工作
