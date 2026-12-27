@@ -117,7 +117,7 @@ input B    [img]      ...
 ```
 [Figure] Overview of [method]. (a) [stage]: given [input], we [do]. (b) ... (c) ... [number in last panel].
 [Figure] [Method] as a [familiar concept]. Just as [known system] does X, ours does Y.
-[Figure] [Task set] comparison. Lines show [mean/median] over [n] seeds; shaded areas show [std/CI]. [Ours] [verb] in [settings].
+[Figure] [Task set] comparison. Lines show [mean/median] over [n] seeds. Shaded areas show [std/CI]. [Ours] [verb] in [settings].
 [Figure] Example [outputs] from [baselines] and ours at matched [budget]. Ours preserves [two concrete details].
 [Figure] Ablation: (Left) replacing A with B keeps performance. (Center) C is needed. (Right) the choice of D matters.
 [Table]  [Task] on [datasets]. Mean ± std over [n] runs. Arrows mark the better direction. Best in bold, second underlined.
@@ -276,6 +276,9 @@ Ours         variant 1            ..               ..
 | 形式化 | 任务定义和记号 | 更重,定理和算法框常进正文 |
 
 ## 十一、自查
+
+先查语言([style.md](../style.md)): 整篇分号不超过 6 个,摘要不用。句子之间有连接词,不靠冒号和短句硬接。跑 `python3 scripts/style_check.py 论文.pdf ml`。
+
 1. 只看前两页,能看到一张图或一张结果汇总表说出本文改了什么?(纯推导型可以没有。)
 2. 贯穿物在摘要、引言、方法、实验、结论里用词一字不变?
 3. 图 1 图注首句说清画的是什么,末句给了看点?

@@ -144,7 +144,7 @@ Numbers above the bars show speedup over the best baseline.
 The dashed line marks <bound>. Error bars show 95% CI over <n> runs. (Higher is better.)
 
 Table N: Comparison of <existing approaches> in <features>.
-Table N: <Metrics> of <System> and <Baseline>. Lower is better; shaded cells mark where <Baseline> is worse.
+Table N: <Metrics> of <System> and <Baseline>. Lower is better. Shaded cells mark where <Baseline> is worse.
 Table N: <Metric>. Numbers in parentheses are improvements over <baseline>.
 Table N: Workloads used in evaluation.
 Table N: Lines of code for porting <System>.
@@ -262,6 +262,9 @@ This paper presents <System>, which <does what> by <how>. <One result sentence>.
 - 工件附录常用小标题 Abstract、Scope、Contents、Hosting、Requirements,Scope 里写能验证哪几条主张,可列出能复现的图表号。
 
 ## 十、自查
+
+先查语言([style.md](../style.md)): 整篇分号不超过 13 个,摘要不用。句子之间有连接词,不靠冒号和短句硬接。跑 `python3 scripts/style_check.py 论文.pdf systems`。
+
 1. 只看图 1 和图注,能说出什么东西在什么条件下不够好,或任务是什么吗?
 2. 引言里能圈出一句洞察,设计节每个部件都能连回它吗?
 3. 动机里每个难点或观察,在设计节有部件,在评测里有实验或数字吗?

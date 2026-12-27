@@ -273,6 +273,8 @@ A preliminary version of this work appeared at <venue>. This article extends it 
 
 ## 十、自查
 
+先查语言([style.md](../style.md)): 整篇分号不超过 14 个,摘要不用。句子之间有连接词,不靠冒号和短句硬接。跑 `python3 scripts/style_check.py 论文.pdf journal`。
+
 1. 节的顺序和目标期刊近期论文一致吗(方法在前还是在后,表题在上还是下)?
 2. 首页没有图,图 1 出现在第 2 到 3 页吗?
 3. 只看图 1 和图注,能说出研究对象和本文做法吗?

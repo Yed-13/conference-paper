@@ -283,12 +283,12 @@ Table N. **Ablation study on [split].** 'w/o X' removes [...]. The best / second
 ### 结论和局限
 - 节名多为 Conclusion。一段,10 行到半栏,第一句 `We presented [Name], a [type] that [capability].`
 - 局限按总指南一.3 处理。实际做法:oral 样本 38 篇里 24 篇正文写了,常见形式是结论节末尾一段加粗 "Limitations.";一般录用里正文写的只有约两成以下。
-- 会议要求写时的骨架:`**Limitations.** Since our approach only [design choice], it can fail to [case]; this may be resolved by [route].`
+- 会议要求写时的骨架:`**Limitations.** Since our approach only [design choice], it can fail to [case]. This may be resolved by [route].`
 
 ## 八、相关工作
 - 引言后单独一节 33/38;结论前 2 篇;整节放附录 3 篇。
 - 按主题分 2 到 4 组,多为 3 组,段首加粗或用编号小节。
-- 每组最后一句说本文差别:`While these methods [do X], they [lack Y]; in contrast, we [...].`
+- 每组最后一句说本文差别:`While these methods [do X], they [lack Y]. In contrast, we [...].`
 - 不放对比表(25 篇里 0 篇)。和已有数据集的勾叉对比表放引言或构建节。
 
 ## 九、补充材料
@@ -306,6 +306,9 @@ Table N. **Ablation study on [split].** 'w/o X' removes [...]. The best / second
 - 匿名版本里的链接、图、数据说明都不能暴露身份。
 
 ## 十、自查
+
+先查语言([style.md](../style.md)): 整篇分号不超过 4 个,摘要不用。句子之间有连接词,不靠冒号和短句硬接。跑 `python3 scripts/style_check.py 论文.pdf vision`。
+
 1. 只看第 1 页,能看到一个输出、一个可见的新旧差别,或一个出错例子吗?(分析类可在第 2 页页顶)
 2. 图 1 图注不读正文能懂吗:输入是什么、输出是什么、看哪里?
 3. 定性网格里所有方法用同一输入、本文位置固定、行列标签齐全吗?

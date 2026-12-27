@@ -381,6 +381,8 @@ ACM MM 的数字见 multimedia.md。
 
 ## 十一、自查
 
+先查语言([style.md](../style.md)): 整篇分号不超过 2 个,摘要不用。句子之间有连接词,不靠冒号和短句硬接。跑 `python3 scripts/style_check.py 论文.pdf icme`。
+
 1. 连参考文献是否在当年的页数限制内 (样本多为 6 页),参考文献是否留够约 1.3 栏?
 2. 用的是 IEEEtran 会议版式 (罗马数字节号、"TABLE I"),没有沿用 ICASSP 或 ACM 模板?
 3. 第 1 页右栏顶或第 2 页顶有图 1,不读正文能看出任务、问题或做法?

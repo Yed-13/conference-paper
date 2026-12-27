@@ -305,6 +305,8 @@ AAAI arXiv 版 21 篇里 8 篇带附录。常见顺序:
 
 ## 十、自查
 
+先查语言([style.md](../style.md)): 整篇分号不超过 4 个,摘要不用。句子之间有连接词,不靠冒号和短句硬接。跑 `python3 scripts/style_check.py 论文.pdf ijcai-aaai`。
+
 实验型
 
 1. 难点有固定名字,并原样出现在图 1、方法小节标题和消融行名里?

@@ -31,6 +31,18 @@ description: "会议和期刊论文写作指南。起草、修改、检查论文
 - 确认投哪个会议或期刊、哪个赛道。不知道就问。
 - 每次都先对比 5 到 10 篇同类论文,做法见 guide.md 第一节开头。
 
+## 文法硬规则
+
+起草每一句时就照做,细节、例外和替换表见 [references/style.md](references/style.md)。
+
+- 默认用句号。分号只用于各项内部有逗号的列举和结构对称的对照。
+- 整篇分号上限(个): 语音、ICME、ACM MM 2,IJCAI、AAAI、视觉 4,数据集 5,ML 6,NLP 7,立场 11,系统 13,期刊 14,HCI 15。摘要不用。
+- 句子之间用 However、Therefore、For example 这类词接上。不靠冒号、", so" 和短句硬接。
+- 冒号只引出清单或具体内容。不用破折号和缩写。
+- 模型和系统不写成人(knows、asks、hears),比较不写成输赢(beats、wins),数字对比写 compared with、respectively。
+- 不用格言式短句和口号标题。不用 delve、underscore、pivotal、showcase。
+- 写完跑 `python3 scripts/style_check.py 论文.pdf 赛道`。
+
 ## 怎么读
 
 1. guide.md 一到五节全读:总原则、像论文不像技术报告、通用写法、公式和数字、图表和版面。

@@ -239,6 +239,9 @@ We have argued that <claim>. <What researchers / reviewers / policymakers should
 - 正文里的反方细节可以点到为止,指向附录。
 
 ## 十、自查
+
+先查语言([style.md](../style.md)): 整篇分号不超过 11 个,摘要不用。句子之间有连接词,不靠冒号和短句硬接。跑 `python3 scripts/style_check.py 论文.pdf position`。
+
 1. 只读标题和摘要,能用一句话说出立场并知道要别人做什么吗?
 2. 前两页有一处加粗句或方框把立场单独亮出来吗?
 3. 后文的加粗句只用来标分论点和小结论吗?

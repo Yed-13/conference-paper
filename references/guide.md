@@ -241,13 +241,51 @@
 
 ### 3.9 标点和语域
 
-完整规则、数据和替换表见 skill `conference-paper` 的 `references/style.md`。写的时候记住这几条:
+**分号**
 
-- 句子之间用 However、Therefore、For example 这类词接上。录用论文句首连接词每万词约 40 个,一篇几乎没有就像解说词。
-- 默认用句号。分号留给项内有逗号的列举和严格对称的对照,整篇个数看 3.1 的表,摘要里不用。
+默认用句号。分号只留给两种情况:
+
+- 列举,而且各项内部已经有逗号: We observe: (1) recall rises with depth; (2) precision, unlike recall, saturates; and (3) cost grows. 项内没有逗号就用逗号。
+- 两个结构对称、要对着读的分句: higher is better; lower is better。分情况定义 if ... ; otherwise ... 也保留。
+
+| 想用分号的地方 | 改成 |
+|---|---|
+| 后句解释前句 | 句号、冒号或 because: The split is speaker-disjoint, so that no voice appears on both sides. |
+| 补一个事实或指路 | 句号或括号: We test five encoders (settings in Appendix B). |
+| ; however, 和 ; therefore, | 句号开头: The probe is cheap. However, it misses rare errors. |
+| this 开头的后果句 | 从句: Because the cache is shared, the second pass is unnecessary. |
+| 一般对照 | whereas、while,或句号加 In contrast |
+
+用多少(2024 到 2026 年录用论文,只数括号外的,上限按 75 分位折算):
+
+| 赛道 | 每千词中位数 | 整篇上限(个) | 整篇一个没有的论文 |
+|---|---|---|---|
+| NLP | 0.89 | 7 | 17% |
+| ML | 0.65 | 6 | 16% |
+| 视觉 | 0.44 | 4 | 26% |
+| 语音 | 0.35 | 2 | 45% |
+| ICME | 0.34 | 2 | 47% |
+| ACM MM | 0.22 | 2 | 40% |
+| IJCAI、AAAI | 0.45 | 4 | 32% |
+| 数据集与基准 | 0.47 | 5 | 24% |
+| 系统 | 0.75 | 13 | 9% |
+| HCI | 0.83 | 15 | 6% |
+| 期刊 | 0.94 | 14 | 8% |
+| 立场 | 1.02 | 11 | 15% |
+
+- 列举里一个分号算一个。超了先把长列举改成分句或项目符号。
+- 用分号连两个完整句子的,8 页稿全文两三处,4 页稿最多一处。
+- 摘要不用分号。同一段不连续两句用分号。压分号时不改用破折号。
+- 写完搜全文的分号,逐个问: 换成句号意思变了吗。没变就换。
+
+**连接词、用词和句子**
+
+- 句子之间用 However、Therefore、For example 这类词接上。录用论文句首连接词每万词约 40 个,一篇几乎没有就像解说词。不靠冒号、", so" 和短句硬接。
 - 冒号只用来引出清单或具体内容。不用破折号和缩写。
 - 模型和系统不写成人(knows、asks、hears),比较不写成输赢(beats、wins),数字对比写 compared with、respectively。
 - 不用格言式短句和口号标题。delve、underscore、pivotal、showcase 直接换掉,crucial、notably、additionally 少用。
+
+更细的数据和替换表见 skill `conference-paper` 的 `references/style.md`,检查用 `scripts/style_check.py`。
 
 ### 3.10 句型
 

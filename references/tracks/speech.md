@@ -215,7 +215,7 @@ ICASSP 分栏预算 (方法型,目测,1 栏约 65 行):
 ```
 Figure 1: Overview of the proposed [method].
 Figure 1: Overall architecture of [X]. (a) Based on [backbone], we add [modules] for [goal]. (b) [module 1] ... (c) ...
-Figure 1: The [pipeline] of [method]. A test sample is sent to [A]; [B] is then used to ...; the prediction is obtained by ...
+Figure 1: The [pipeline] of [method]. A test sample is sent to [A]. [B] is then used to ..., and the prediction is obtained by ...
 Figure 1: [Name] architecture. Blocks with the same colour share parameters; grey blocks are frozen.
 Figure 1: Traditional framework vs. our proposed framework.
 Figure 2: [Measure] as a function of [factor 1] and [factor 2].
@@ -322,6 +322,8 @@ Ours             **..**    **..**    **..**    **..**
 不带附录。补充材料、代码、音频样例用链接,位置见过摘要末句、第 1 页脚注、结论三种。
 
 ## 十、自查
+
+先查语言([style.md](../style.md)): 整篇分号不超过 2 个,摘要不用。句子之间有连接词,不靠冒号和短句硬接。跑 `python3 scripts/style_check.py 论文.pdf speech`。
 
 1. 第 1 页引言标题是否落在左栏中部,摘要连 Index Terms 是否约 22 行?
 2. 引言是否约 75 行,并在第 2 页开头之前结束?

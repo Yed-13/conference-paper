@@ -78,6 +78,8 @@
 
 分情况定义(if ...; otherwise ...)是固定写法,保留。
 
+两种误用不要出现。一是分号后面不是完整句子,例如接分词短语或 which、because、except 引导的从句,这里用逗号。二是引出清单时用了分号,这里用冒号: three settings: clean, noisy and reverberant。
+
 改法示例:
 
 | 原句 | 改成 |
@@ -191,11 +193,18 @@ carry out、point out、rule out 是正常书面语,不用改。
 - 强调靠位置和数值: 结论放段首,给差值和区间。significantly 只在做过检验时用统计含义。
 - Note that 是正常写法,基准里三分之二的论文用过。
 
-## 八、不必改
+## 八、句长、人称和问句
+
+- 句长中位 19 到 22 词。超过 40 词的句子占 4% 到 9%,不超过 10 词的占 10% 到 14%。长短交替,但不靠连串短句做节奏。
+- we 是正常写法,每千词 8 到 15 个。说自己做了什么用主动句: We train ...,不绕成被动。
+- 问句不忌讳: 立场、HCI 和系统论文一半以上至少有一个(多是研究问题),视觉、语音、ICME 少见。
+- 感叹号不用。
+
+## 九、不必改
 
 the key idea、bottleneck、collapse(术语)、even、exactly、in particular、let the model do、by itself、N times larger、far more、偶尔一个设问。
 
-## 九、首句
+## 十、首句
 
 引言第一句按 2024 到 2026 年的 1,100 篇逐条归类(单人判读,个位数的差别不要当真):
 
